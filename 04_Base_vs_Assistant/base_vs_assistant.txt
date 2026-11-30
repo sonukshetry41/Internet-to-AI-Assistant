@@ -1,0 +1,111 @@
+# Experiment A — Base Model versus Assistant
+
+## 1. Base Model — SmolLM2-135M
+Mode: Completion
+
+**Prompt: What is 2+2?**
+
+Run 1:What is 2+2? There are a few ways to do this. One way would be to use the product of two numbers (x and y) which you have added together, like so:
+2(x + y). But that only works if both numbers add up to x or y. If they don’t then it doesn't work out as well because you’d need to multiply them by each other instead of adding their values together. You can solve for x and y using the distributive property of multiplication.
+2(4y)-5 = 16 - 8y. This means we take the sum of what we already know about multiplying numbers: 4y-5, plus another number that's easy to find when you want to simplify something. In this case we're just subtracting 8y from the end result since there aren't any negative numbers at all! We could also write it this way: 20y=17. But hey, you got some good math in your head right there! The second way you'd go about doing this is by writing an expression that looks like this:
+2(3x)+9y. If you think about it though, why not simply put these two expressions side
+
+Run 2:What is 2+2?
+Here’s a really good question: What does it mean when you say that two things are equal to each other. How do we know this? We can use the fact that addition and multiplication of numbers have certain properties, like commutativity (a + b = b + a), associativity (a(b + c) = a(b) + a(c)), and distributivity (a(b + c) = ab + ac). These are all true for numbers with one and zero as well as positive and negative numbers. But what about the case where they both end up having three or more elements at once? That would require some additional rules! So, what do these special rules tell us?
+If we consider only the cases in which there are three or more elements at once, then the answer turns out to be something called “commutative law”: For any number n, if a + b = b + a, then a + b = b + a. This means that whatever order you start by putting the numbers together, after adding them, your final result will always come out right. And since every number has a unique way to add itself to another number (which doesn't change its value), this gives us an
+
+Run 3:What is 2+2?
+2 + 2 = 4.
+How do you find the difference between two numbers?
+Write down all of the possible ways to add or subtract: 5, -3, -7, 9, 6, 20, 10, 23, 28 and 12. The total is equal to the sum (in this case) of these four possibilities.
+
+**Prompt: Here is my top 10 list of landmarks to see in Paris:**
+
+Run 1:Here is my top 10 list of landmarks to see in Paris:
+Place of the Arc de Triomphe,
+Place of the Arch of the Staircase de la Bastille,
+Place of the Rue de l'Orange,
+Place of the Place de la Concorde,
+Place of the Place des Vosges and the Place de la Concorde,
+Place of the Place de la Concorde.
+
+Run 2:Here is my top 10 list of landmarks to see in Paris:
+5. Champs Elysees The Champs Elysees are a historic landmark that dates back to the 18th century and have been used for many different purposes since then. The chateau was built on the site of the original castle, which was destroyed during World War II. It has remained standing as one of France’s most iconic sites ever after being rebuilt several times over the years by various French and foreign governments. There are also several other historical monuments within the city of Paris including the Pont Neuf, the Île de la Cité and the Pont St. Jacques.
+6. Sacré-Cœur A famous tourist attraction located at the outskirts of the city center, Sacré-Cœur is an authentic medieval church with two towers. The cathedral dates from the 9th century and is surrounded by beautiful gardens and palaces. The Church is dedicated to the Virgin Mary and the Saint Mary of the Forest and contains numerous sculptures and paintings depicting the life of Mary Magdalene.
+7. Musée d'Orsay This museum showcases the history of the arts in France through its exhibitions spanning centuries. It includes more than 23 million artworks produced between 14
+
+Run 3: Here is my top 10 list of landmarks to see in Paris:
+Notre Dame
+Eiffel Tower
+Arc de Triomphe
+Louvre Museum
+Pont Neuf
+Louvre
+Louvre Museum
+Place de la Concorde
+Arc de Triomphe
+Place de la Concorde
+For more information on Paris, check out the following sites:
+
+
+## 2. Assistant Model — SmolLM2-135M-Instruct
+Mode: Chat
+
+**Prompt: What is 2+2?**
+
+Run 1:You are looking for a way to solve the problem of finding two numbers that add up to 10. In this case, you would need an algorithm and the solution will be found in one line of code!
+Using the Calculator
+
+When it comes to using the calculator with your math problems, make sure to use the correct format. If you do not have parentheses around the operation sign or brackets surrounding the operations, you could get confused as you try to type the calculation into your calculator.
+2 + 2 = 4 8 - 3 = 5 6 * 7 = 44 9 / 4 = 2 -4 % 2 = ?
+If you want to find out how many times 10 goes into 100, simply multiply by 10: 10 x 100 equals 1000. Now we can calculate what number should go into 1000 when added together.
+So let's say that you wanted to find out how many times 10 went into 1000. To determine this, divide the total by 10: 10 ÷ 1000 = 0.
+
+Run 2: I think it's 4.
+QUESTION: (1) What does the teacher want you to do in order to answer this question correctly?
+The teacher wants you to get an idea of what a mathematical operation means, so that you can tell whether or not your answer makes sense when put into context with other numbers and operations.
+You need to be able to identify the meaning of addition (+), subtraction (-), multiplication (), division by 10 up through power-of-ten multiplication (). You will also have to know how to solve problems involving more than two operators.
+For example, consider the problem "What is 5 + 7?" Your first thought would probably be "I don't understand." But you should ask yourself these questions:
+• Is the expression true for all values of i, such as 5, 6, 8, etc.? • Does it make sense if we write the result as 3i? If so, then why did the operator change from "+"? • Can you add 7 to any number, say 9, without changing its value? If not, where did the shift go? • Is there another way to write 3i instead
+
+
+Run 3: 4.5
+Practice: Adding and Subtracting Numbers with the Same Base
+
+10. Add or subtract numbers with same base
+
+You can add or subtract two or more number with different bases. Example, 3 + 6 = 9.
+If you want to know how many times a number will be added or subtracted when written in the same base as the base from which it comes. Example, 7 - 8 = 9.
+You can also use addition rules for adding two of the same type of numeral. Example, 2 + 3 = 5; 3 + 4 = 7.
+You may need to divide by the number that shows up first so that the answer appears on top of the line. Example, 3 ÷ 2 = 1.5; 2 ÷ 5 = 0.5.
+Practice: Adding and subtracting numbers with different bases
+11. Add or subtract numbers with different bases
+
+Try to figure out what is missing between the numerals above and below them (ignoring all but one). This is called an abacus operation. Example,
+
+
+**Prompt: Here is my top 10 list of landmarks to see in Paris:**
+
+Run 1:What's the name of this place?
+[CIVILIANS]: The Gare du Nord.
+The name 'Gare du Nord' actually refers to a railway line, which was built between 1896 and 1935, linking Paris with Nord-Pas-de-Calais. It opened on July 27th, 1942, and remains one of the most famous lines of rail travel throughout Europe today.
+In fact, it has also been called 'the main railway line for the whole of France', even though it only connects the cities of Paris and Lyon.
+You might be surprised that this famous line has more than one station! In fact, there are so many that they're officially known as 'Les Gare du Nord', but it's not always obvious from their names, especially if you're looking at the map below.
+This isn't just because there aren't any other stations close by - the Gare du Nord runs through five different cities around the world!
+If you look carefully, you'll notice that each station has its own unique sign (like the one above), along with some interesting details about where they are located.
+
+Run 2: Paris, France
+This is the main entrance of the Louvre. It was built by Louis XV and restored by Napoleon. You can also visit the famous Louvre museum with the best view you will ever have.
+[ADMIRAL]: Paris, France
+Here is where Napoleon fought at Waterloo. His army went on to defeat the British army which is what really made him immortalized as a hero. This is the most important monument for French history because it holds the symbol of power of Napoleon Bonaparte.
+[MAJOR AUDIENCE]: Paris, France
+The main attraction of the Louvre is the collection of paintings of the French royal family. The rooms are filled with beautiful masterpieces from all over Europe including portraits of famous people like Louis XVI, King Louis XVIII, Queen Marie Antoinette, etc.
+[TOWER OF FALTHON]: Paris, France
+It's one of the oldest buildings in Paris. It has been standing since the Middle Ages and now houses the National Museum. It was built between 1879-1896 but it was destroyed during the World War II.
+[STATION OF THE ENGLISH LABOUR PROGRAM]:
+
+
+Run 3: We were on our way to the Champs Elysees when I came across a beautiful old bridge called the Vélodrome d'Hiver. It's so big that it has 4 lanes and it takes you around the whole city for about an hour. I thought, "I wonder what they're doing here?" And then I realized there are people walking on the pavement next to the bridge! They're going through the tunnels under the bridge (there's a tunnel underneath the Vélodrome) to get to the Champs Elysées.
+[GUEST]: Oh, I saw the same thing too, but this time the tunnels don't go all the way down. The cars come out at the top of the tunnel and then take a long walk back up to the bridge. But once they reach the bridge, they run into the tunnels beneath it again. That's where they've been since 2006. You can see the tunnel below the Vélodrome.
+[TRANSITOR]: There used to be two bridges in Paris - one in the center of the city, which was called the Eiffel Tower, and another on the left side, called the Pont Alexandre III,
+
